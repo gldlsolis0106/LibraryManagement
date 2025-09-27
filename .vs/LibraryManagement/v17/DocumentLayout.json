@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Glydel\\OneDrive\\Documents\\BSCpE\\SECOND SEM\\Software Development\\LibraryManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CF1DB0C7-518B-4D95-AD36-E14B216DF422}|LibraryManagement\\LibraryManagement.csproj|c:\\users\\glydel\\onedrive\\documents\\bscpe\\second sem\\software development\\librarymanagement\\librarymanagement\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CF1DB0C7-518B-4D95-AD36-E14B216DF422}|LibraryManagement\\LibraryManagement.csproj|solutionrelative:librarymanagement\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF1DB0C7-518B-4D95-AD36-E14B216DF422}|LibraryManagement\\LibraryManagement.csproj|c:\\users\\glydel\\onedrive\\documents\\bscpe\\second sem\\software development\\librarymanagement\\librarymanagement\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF1DB0C7-518B-4D95-AD36-E14B216DF422}|LibraryManagement\\LibraryManagement.csproj|solutionrelative:librarymanagement\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Glydel\\OneDrive\\Documents\\BSCpE\\SECOND SEM\\Software Development\\LibraryManagement\\LibraryManagement\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "LibraryManagement\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Glydel\\OneDrive\\Documents\\BSCpE\\SECOND SEM\\Software Development\\LibraryManagement\\LibraryManagement\\MainWindow.xaml*",
+              "RelativeToolTip": "LibraryManagement\\MainWindow.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-03T05:58:42.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Glydel\\OneDrive\\Documents\\BSCpE\\SECOND SEM\\Software Development\\LibraryManagement\\LibraryManagement\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "LibraryManagement\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Glydel\\OneDrive\\Documents\\BSCpE\\SECOND SEM\\Software Development\\LibraryManagement\\LibraryManagement\\MainWindow.xaml.cs",
+              "RelativeToolTip": "LibraryManagement\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAgwF0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T05:58:37.321Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
